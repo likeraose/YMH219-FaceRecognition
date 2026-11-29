@@ -18,7 +18,7 @@ OpenCvSharp kütüphanesi ile kameradan veya resim dosyasından görüntü alıp
 - Web kamerası (isteğe bağlı; resim dosyasıyla da çalışır)
 
 **Visual Studio ile:**
-1. Depoyu klonlayın: `git clone https://github.com/KULLANICI_ADI/YMH219-FaceRecognition.git`
+1. Depoyu klonlayın: `git clone https://github.com/likeraose/YMH219-FaceRecognition.git`
 2. `YMH219-FaceRecognition.sln` dosyasını Visual Studio ile açın.
 3. NuGet paketleri otomatik geri yüklenir, `F5` ile çalıştırın.
 
@@ -68,6 +68,6 @@ dotnet run
 
 ## Öğrenci Bilgileri
 
-- **Ad Soyad:** AD SOYAD
-- **Öğrenci No:** OGRENCI_NO
+- **Ad Soyad:** Etem İbiş
+- **Öğrenci No:** 225541041
 - **Ders:** Nesne Tabanlı Programlama (YMH 219)
